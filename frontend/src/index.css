@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	color-scheme: light dark;
+	--dd-bg: 249 250 251; /* gray-50 */
+	--dd-card: 255 255 255; /* white */
+	--dd-text: 17 24 39; /* gray-900 */
+	--dd-muted: 107 114 128; /* gray-500 */
+	--dd-primary: 79 70 229; /* primary-600 */
+	--dd-primary-700: 67 56 202; /* primary-700 */
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-family: theme('fontFamily.sans');
+	background: rgb(var(--dd-bg));
+	color: rgb(var(--dd-text));
+}
+
+/* App shell header gradient helper */
+.dd-gradient {
+	background-image: radial-gradient(1200px 300px at 10% -10%, rgba(99,102,241,0.20), rgba(99,102,241,0) 60%),
+		linear-gradient(90deg, rgba(99,102,241,0.10), rgba(99,102,241,0.02));
+}
+
+/* Card utility to unify look */
+.dd-card {
+	@apply rounded-lg border border-gray-200 bg-white shadow-sm;
+}
